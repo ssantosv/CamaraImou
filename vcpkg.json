@@ -1,0 +1,14 @@
+{
+  "name": "camara-imou",
+  "version-string": "1.0.0",
+  "builtin-baseline": "277978ad2eddc3b05ecf288dcd33071968cd2f79",
+"dependencies": [
+    {
+      "name": "ffmpeg",
+      "features": [
+        "network",
+        "ffmpeg"
+      ]
+    }
+  ]
+}

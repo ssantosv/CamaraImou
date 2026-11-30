@@ -1,0 +1,1 @@
+.venv\Scripts\python.exe -m PyInstaller --exclude-module numpy --exclude-module cv2 --exclude-module pygame --noconfirm --clean --name "CamaraImou-Control" --windowed --icon "camara-imou-control.ico" --add-data "camara-imou-control.png;." --add-data "camara-imou-control.ico;." interfaz.py

@@ -1,0 +1,12 @@
+.venv/
+venv/
+build/
+dist/
+vcpkg_installed/
+third_party/
+__pycache__/
+*.pyc
+*.exe
+*.dll
+config.ini
+.env
