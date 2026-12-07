@@ -48,6 +48,8 @@ The engine is written in C++ on purpose. Speed matters here: every frame has to 
 
 It could be done in Python, and it is certainly possible, but the delay becomes a problem. Moving raw video frames through Python bindings, copying them between buffers and processing them per pixel adds latency and CPU use, and for a live webcam that lag is very noticeable in a call. I chose to keep the video path in C++ and use Python only where speed doesn't matter: the control UI, the configuration and the ONVIF discovery.
 
+I had compiled the FFmeg libraries myself to reduce the project's file size. It takes a while but is worth.
+
 ## How it works
 
 ```text
